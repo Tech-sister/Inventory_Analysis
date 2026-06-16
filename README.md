@@ -1,1 +1,1 @@
-# Inventory_Analysis
+# inventory-analysis
